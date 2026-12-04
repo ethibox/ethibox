@@ -33,6 +33,8 @@ const deleteQuery = async (req, res, user) => {
             domain: app.domain,
             email: user.email,
             releaseName: app.releaseName,
+            feedback,
+            comment,
         });
 
         await remove(app.releaseName);

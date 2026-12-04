@@ -128,7 +128,8 @@
                     "too_complex": "C'était trop complexe à utiliser",
                     "low_quality": "La qualité faisait défaut",
                     "other": "Autre motif",
-                    "comment": "Précisez votre motif"
+                    "comment": "Précisez votre motif",
+                    "alternative": "Laquelle ? (facultatif)"
                 },
                 "uninstall": "Désinstaller",
                 "cancel": "Annuler"

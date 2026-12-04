@@ -23,11 +23,11 @@ export default ({ value, onChange }) => {
                     <option key={feedback} value={feedback}>{t(`apps.delete.modal.feedback.${feedback}`)}</option>
                 ))}
             </Select>
-            {value.feedback === 'other' && (
+            {['other', 'switched_service'].includes(value.feedback) && (
                 <Input
                     id="comment"
                     className="mt-4"
-                    label={t('apps.delete.modal.feedback.comment')}
+                    label={t(value.feedback === 'other' ? 'apps.delete.modal.feedback.comment' : 'apps.delete.modal.feedback.alternative')}
                     value={value.comment}
                     onChange={(e) => onChange({ ...value, comment: e.target.value })}
                     data-test="uninstall-comment"

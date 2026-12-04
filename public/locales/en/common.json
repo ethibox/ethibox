@@ -128,7 +128,8 @@
                     "too_complex": "Ease of use was less than expected",
                     "low_quality": "Quality was less than expected",
                     "other": "Other reason",
-                    "comment": "Please tell us more"
+                    "comment": "Please tell us more",
+                    "alternative": "Which one? (optional)"
                 },
                 "uninstall": "Uninstall",
                 "cancel": "Cancel"

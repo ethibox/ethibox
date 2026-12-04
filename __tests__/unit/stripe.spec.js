@@ -76,6 +76,7 @@ test('Should cancel a stripe subscription', async () => {
     expect(updatedSubscription.status).toBe('canceled');
     expect(updatedSubscription.cancellation_details.feedback).toBe('other');
     expect(updatedSubscription.cancellation_details.comment).toBe('Too slow');
+    expect(updatedSubscription.metadata.cancellation_comment).toBe('Too slow');
 }, 20000);
 
 test('Should create multiple stripe subscriptions with the same product name', async () => {
