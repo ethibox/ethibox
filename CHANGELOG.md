@@ -1,5 +1,17 @@
 # Changelog
 
+## [2.24.0](https://github.com/ethibox/ethibox/compare/v2.23.1...v2.24.0) (2026-12-04)
+
+
+### Features
+
+* add cancellation field ([606fb4e](https://github.com/ethibox/ethibox/commit/606fb4e03adba8013cc0380863ec3bbeef79c8ec))
+
+
+### Bug Fixes
+
+* invoice table keys ([99835e9](https://github.com/ethibox/ethibox/commit/99835e9684d50a1e85c808da0047263301cfdf1b))
+
 ## [2.23.1](https://github.com/ethibox/ethibox/compare/v2.23.0...v2.23.1) (2026-11-22)
 
 
