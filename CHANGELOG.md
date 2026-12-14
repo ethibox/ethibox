@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.25.0](https://github.com/ethibox/ethibox/compare/v2.24.0...v2.25.0) (2026-12-14)
+
+
+### Features
+
+* add stack override support ([488f3cf](https://github.com/ethibox/ethibox/commit/488f3cf7b4d12eb3232db1e69d1e2823754e3723))
+
 ## [2.24.0](https://github.com/ethibox/ethibox/compare/v2.23.1...v2.24.0) (2026-12-04)
 
 
