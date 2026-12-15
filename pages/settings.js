@@ -119,7 +119,7 @@ export default ({ email, firstName = '', lastName = '', paymentMethod = null, st
             <h1 className="text-2xl font-semibold text-gray-900">{t('settings.title')}</h1>
             <h2 className="mt-1 text-sm text-gray-500">{t('settings.description')}</h2>
 
-            <form onSubmit={onSave}>
+            <form method="post" onSubmit={onSave}>
                 <div className="container my-10 bg-white text-gray-700 overflow-hidden shadow rounded-lg divide-y divide-gray-200 my-4">
                     <div className="px-4 py-5 sm:p-6">
                         <div className="mb-6">

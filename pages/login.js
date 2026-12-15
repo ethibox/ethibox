@@ -65,7 +65,7 @@ export default () => {
             </div>
 
             <div className="mt-10 sm:mx-auto sm:w-full sm:max-w-sm">
-                <form onSubmit={handleSubmit} className="space-y-6">
+                <form method="post" onSubmit={handleSubmit} className="space-y-6">
                     <Input
                         id="email"
                         name="email"

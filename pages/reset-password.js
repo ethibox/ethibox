@@ -79,7 +79,7 @@ export default ({ token }) => {
             </div>
 
             <div className="mt-10 sm:mx-auto sm:w-full sm:max-w-sm">
-                <form onSubmit={handleResetSubmit} className="space-y-6">
+                <form method="post" onSubmit={handleResetSubmit} className="space-y-6">
                     <Input
                         id="password"
                         name="password"

@@ -71,7 +71,7 @@ const SettingsModal = ({ app, open, onClose, onSaved, onError, onUninstall }) =>
                 <Modal.Title>{t('apps.settings.modal.title', { name: app?.name })}</Modal.Title>
                 <Modal.Description>{t('apps.settings.modal.description')}</Modal.Description>
             </Modal.Header>
-            <form id="app-settings-form" onSubmit={onSubmit} onChange={handleChange} className="px-4 sm:px-6">
+            <form id="app-settings-form" method="post" onSubmit={onSubmit} onChange={handleChange} className="px-4 sm:px-6">
                 <Input id="domain" name="domain" label={t('apps.settings.modal.domainLabel')} prefix="https://" defaultValue={app?.domain} className="mb-4" data-test="app-domain" />
                 {app?.envs?.map((env) => (
                     env.type === 'select' ? (
