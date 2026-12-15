@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.25.1](https://github.com/ethibox/ethibox/compare/v2.25.0...v2.25.1) (2026-12-15)
+
+
+### Bug Fixes
+
+* add post method to forms ([a7fcf6c](https://github.com/ethibox/ethibox/commit/a7fcf6c1acff0a2b4525c11cb45f9a85979630c1))
+
 ## [2.25.0](https://github.com/ethibox/ethibox/compare/v2.24.0...v2.25.0) (2026-12-14)
 
 
