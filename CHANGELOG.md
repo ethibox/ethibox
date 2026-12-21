@@ -1,5 +1,13 @@
 # Changelog
 
+## [2.25.1](https://github.com/ethibox/ethibox/compare/v2.25.0...v2.25.1) (2026-12-21)
+
+
+### Bug Fixes
+
+* add post method to forms ([a7fcf6c](https://github.com/ethibox/ethibox/commit/a7fcf6c1acff0a2b4525c11cb45f9a85979630c1))
+* retrieve all invoices ([9b6a12e](https://github.com/ethibox/ethibox/commit/9b6a12e9e07cc4e33ee1890f6c64301c1af788ab))
+
 ## [2.25.0](https://github.com/ethibox/ethibox/compare/v2.24.0...v2.25.0) (2026-12-14)
 
 
