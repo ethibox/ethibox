@@ -1,6 +1,6 @@
 import fs from 'fs';
 import { jest } from '@jest/globals';
-import { TEST_EMAIL, TEST_PASSWORD } from '../../lib/constants';
+import { STATE, TEST_EMAIL, TEST_PASSWORD } from '../../lib/constants';
 
 jest.unstable_mockModule('../../lib/docker', () => ({
     init: jest.fn().mockResolvedValue(true),
@@ -337,3 +337,19 @@ test('Should not update disabled envs', async () => {
     const env = await Env.findOne({ where: { value: 'newpassword' } });
     expect(env).toBeNull();
 }, 20000);
+
+test.each(['PUT', 'DELETE'])('Should reject %s on a deleted app', async (method) => {
+    const [user] = await User.findOrCreate({ where: { email: TEST_EMAIL }, defaults: { password: TEST_PASSWORD } });
+    const releaseName = `deleted-${method.toLowerCase()}`;
+    const domain = `${releaseName}.localhost`;
+    const app = await App.create({ releaseName, domain, userId: user.id, state: STATE.DELETED });
+
+    const req = { method, headers: { 'x-user-email': TEST_EMAIL }, body: { releaseName, domain } };
+    const res = { status: jest.fn().mockReturnThis(), json: jest.fn().mockReturnThis() };
+
+    await handler(req, res);
+    await app.reload();
+
+    expect(res.status).toHaveBeenCalledWith(404);
+    expect(app.state).toBe(STATE.DELETED);
+});

@@ -135,7 +135,7 @@ const putQuery = async (req, res, user) => {
     const t = useTranslation(req?.headers?.['accept-language']);
     const { releaseName, domain, envs } = req.body || {};
 
-    const app = await App.findOne({ where: { releaseName, userId: user.id } });
+    const app = await App.findOne({ where: { releaseName, userId: user.id, state: { [Op.ne]: STATE.DELETED } } });
 
     if (!app) return res.status(404).json({ message: t('app_not_found') });
 
@@ -204,7 +204,7 @@ const deleteQuery = async (req, res, user) => {
     const t = useTranslation(req?.headers?.['accept-language']);
     const { releaseName, feedback, comment } = req.body || {};
 
-    const app = await App.findOne({ where: { releaseName, userId: user.id } });
+    const app = await App.findOne({ where: { releaseName, userId: user.id, state: { [Op.ne]: STATE.DELETED } } });
 
     if (!app) {
         return res.status(404).json({ message: t('app_not_found') });
