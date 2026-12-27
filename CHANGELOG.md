@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.25.2](https://github.com/ethibox/ethibox/compare/v2.25.1...v2.25.2) (2026-12-27)
+
+
+### Bug Fixes
+
+* ignore deleted apps ([0a321eb](https://github.com/ethibox/ethibox/commit/0a321ebe82d62e888b20122e1d7f5f99f1ba7e13))
+
 ## [2.25.1](https://github.com/ethibox/ethibox/compare/v2.25.0...v2.25.1) (2026-12-21)
 
 
