@@ -95,6 +95,7 @@ it('Should handle API error gracefully', () => {
 
 it('Should redirect to login if not authenticated', () => {
     cy.clearCookies();
+    cy.reload();
 
     cy.url({ timeout: 10000 }).should('include', '/login');
 });
